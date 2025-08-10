@@ -7,7 +7,7 @@ Neste projeto, desenvolvi uma **Landing Page** utilizando **HTML** e **CSS**, ap
 - Propriedades básicas de estilização
 - Unidades de medida **relativas** e **absolutas**
 
-🔗 **[Clique aqui para visualizar o resultado final](URL_DO_PROJETO)**
+![Prévia da Landing Page](img-resultado-final.png)
 
 ---
 
@@ -16,9 +16,6 @@ Este repositório contém o código-fonte do desafio proposto pela **Digital Inn
 
 - **Código-fonte original:** [Repositório Oficial](https://github.com/digitalinnovationone/trilha-css-desafio-01)  
 - **Protótipo no Figma:** [Acessar Protótipo](https://www.figma.com/file/3PiokoJj9IhGDnNiWAJbz7/DIO---Desafio-01?node-id=0%3A1)
-
-
-![Prévia da Landing Page](assets/preview.png)
 
 ---
 
